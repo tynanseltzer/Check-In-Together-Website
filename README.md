@@ -4,9 +4,19 @@ Official website for Check In Together emergency safety check-in service. This s
 
 ## 📁 Files
 
-- `index.html` - Main website (single-page with all required sections)
-- `styles.css` - Professional styling with responsive design
-- `script.js` - Smooth scrolling and animations
+Each page is its own folder with an `index.html` (separate pages since 2026-12-25; before that
+everything was one long page). The menu (Home, How it works, Pricing, Questions, Contact) and the
+footer are repeated in every page: change them in all of them.
+
+- `index.html` - Front page. The short script at its top sends old addresses such as `/#privacy`,
+  `/#terms`, `/#consent` and `/#sms-policy` to the new pages. The apps, the stores and the Twilio
+  registration use those addresses: never remove it.
+- `how-it-works/` - The steps, what each person sees, and the limits
+- `pricing/`, `questions/`, `contact/`
+- `consent/` - Who sends the texts, how opting in works, the consent wording
+- `sms-policy/`, `privacy/`, `terms/`, `delete-account/`
+- `check-on-a-parent-who-lives-alone/`, `daily-check-in-without-a-smartphone/` - Guides
+- `styles.css` - All styling; there is no other script
 - `README.md` - This file
 
 ## 🚀 Quick Start
@@ -67,44 +77,44 @@ Upload these files to any web hosting:
 
 ## 📋 Content Sections
 
-### ✅ Homepage (#home)
+### ✅ Who sends the texts (/consent/)
 - Service description
 - Who sends messages (Check In Together LLC)
 - Non-marketing statement
 - Links to all policies
 
-### ✅ How It Works (#how-it-works)
+### ✅ How It Works (/consent/#how-it-works)
 - Step-by-step user flow
 - Emergency contact opt-in process
 - Sample SMS messages
 - Frequency information
 
-### ✅ Consent & Opt-In (#consent)
+### ✅ Consent & Opt-In (/consent/#consent)
 **Critical for Twilio verification - Paste this URL in their form**
 - Exact opt-in wording
 - What "YES" means
 - Consent record storage details
 - Screenshot placeholders
 
-### ✅ SMS Policy (#sms-policy)
+### ✅ SMS Policy (/sms-policy/)
 - STOP instructions
 - HELP information
 - Support contact
 - Message & data rates disclosure
 
-### ✅ Privacy Policy (#privacy)
+### ✅ Privacy Policy (/privacy/)
 - Data collection details
 - Information sharing (Twilio as processor)
 - Retention periods
 - User rights (access, deletion, etc.)
 
-### ✅ Terms of Service (#terms)
+### ✅ Terms of Service (/terms/)
 - Emergency disclaimer (NOT 911 replacement)
 - User responsibilities
 - Abuse policy
 - Limitation of liability
 
-### ✅ Contact (#contact)
+### ✅ Contact (/contact/)
 - Support email: support@checkintogetherapp.com
 - Operator: Check In Together LLC
 - Location: United States
@@ -115,9 +125,9 @@ Upload these files to any web hosting:
 When submitting your Twilio toll-free verification form:
 
 1. **Website URL**: `https://your-domain.com`
-2. **Consent Page URL**: `https://your-domain.com#consent`
-3. **Privacy Policy URL**: `https://your-domain.com#privacy`
-4. **Terms of Service URL**: `https://your-domain.com#terms`
+2. **Consent Page URL**: `https://your-domain.com/consent/`
+3. **Privacy Policy URL**: `https://your-domain.com/privacy/`
+4. **Terms of Service URL**: `https://your-domain.com/terms/`
 
 ### Key Points to Highlight in Twilio Form:
 
